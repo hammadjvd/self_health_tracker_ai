@@ -1,0 +1,17 @@
+{
+  "date": "2025-12-30",
+  "weight": null,
+  "calories_eaten": 0,
+  "water_intake_l": 0,
+  "meals": [],
+  "goal_calories": 2000,
+  "protein_eaten": 0,
+  "carbs_eaten": 0,
+  "fats_eaten": 0,
+  "fiber_eaten": 0,
+  "goal_protein_g": 50,
+  "goal_carbs_g": 200,
+  "goal_fats_g": 65,
+  "goal_fiber_g": 25,
+  "goal_water_l": 2.5
+}
